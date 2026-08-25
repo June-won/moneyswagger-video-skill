@@ -29,7 +29,7 @@ typography:
   label:       { fontFamily: "Noto Sans KR", cqw: 0.9, weight: 500, tracking: "0.14em", color: "chalk-faint" }
   kicker:      { fontFamily: "Noto Sans KR", cqw: 1.0, weight: 700, tracking: "0.2em", color: "red" }
   # — display ramp (차콜 세계: 고딕 볼드. 크기가 위계, 굵기는 700 고정) —
-  chapter-head:{ fontFamily: "Noto Sans KR", cqw: 2.4, weight: 700, lineHeight: 1.2, color: "chalk" }
+  chapter-head:{ fontFamily: "Noto Sans KR", cqw: 4.5, weight: 700, lineHeight: 1.2, color: "chalk" }  # v1.1: 2.4→4.5 (실제 제작 피드백 "너무 작아")
   headline:    { fontFamily: "Noto Sans KR", cqw: 4.2, weight: 700, lineHeight: 1.25, color: "chalk" }
   display:     { fontFamily: "Noto Sans KR", cqw: 6.5, weight: 700, lineHeight: 1.15, color: "chalk" }
   vbig-word:   { fontFamily: "Noto Sans KR", cqw: 10.0, weight: 800, lineHeight: 1.0, color: "chalk" }
@@ -131,14 +131,16 @@ motion-notes:  # frame.md는 컴포지션 스펙이지만, 이 스타일의 움�
 ## Composition Rules
 
 ### Do
-- 차콜 프레임엔 모눈 그리드를 항상 깐다. 종이 프레임엔 절대 깔지 않는다.
+- 차콜 프레임엔 모눈 그리드를 항상 깐다 (그리드 그라운드는 `class="clip"` 전체화면 레이어로 —
+  container law의 주체는 이 clip 레이어다). 종이 프레임엔 절대 깔지 않는다.
 - 고딕(Noto Sans KR 700)은 차콜 세계, 명조(Noto Serif KR)는 종이 세계 — 섞지 않는다.
 - 아이콘은 윤곽선 위주 플랫 벡터. 순차 등장 간격 8–12프레임.
 - 골드·레드는 의미가 있을 때만. 한 프레임에 강조색 1종까지.
 - 자막은 골드, 하단 고정, 호흡 단위로 끊는다.
 
 ### Don't
-- 사진·실사 텍스처 금지 (이 파일럿에선 시네마틱 푸티지 축 제외).
+- **장식용** 사진·실사 텍스처 금지 — 단, 발화가 구체 사례를 언급하는 순간의 실사 인서트
+  (인용 컷: 쇼츠·사진·증거 그리드)는 이 스타일의 정식 문법이며 예외다.
 - 회전, 바운스, 오버슈트 금지 — 요소는 떠오르고 정지한다.
 - 라운드 코너, 드롭섀도, 그라디언트 금지 (종이 비네트 예외).
 - 화면에 요소 2개 이상 동시 신규 등장 금지.
